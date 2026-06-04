@@ -1286,11 +1286,11 @@
       },
       "Stripe.net": {
         "type": "Transitive",
-        "resolved": "48.5.0",
-        "contentHash": "wOAZYR0EnrLMok/ScfVOpTxjci+n3vFP0A7w/BE63yJdkRSDwZVCJIhlOjeJvgyQnMX8ZbwDAHMaxaiDa0Z5TA==",
+        "resolved": "51.2.0",
+        "contentHash": "lxylbSfZDXK9hW2ZvivnxLL/raCOxlvjUYyv2IXwWbq1DUxQ9OFhMwslLq+7JudBQ0ysd9ThV34CjrByyFnu7w==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "System.Configuration.ConfigurationManager": "8.0.0"
+          "System.Configuration.ConfigurationManager": "9.0.0"
         }
       },
       "System.ClientModel": {
@@ -1502,7 +1502,7 @@
           "RabbitMQ.Client": "[7.1.2, 7.1.2]",
           "SendGrid": "[9.29.3, 9.29.3]",
           "Serilog.Extensions.Logging.File": "[3.0.0, 3.0.0]",
-          "Stripe.net": "[48.5.0, 48.5.0]",
+          "Stripe.net": "[51.2.0, 51.2.0]",
           "YubicoDotNetClient": "[1.2.0, 1.2.0]",
           "ZiggyCreatures.FusionCache": "[2.0.2, 2.0.2]",
           "ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis": "[2.0.2, 2.0.2]",
@@ -1512,7 +1512,7 @@
       "infrastructure.dapper": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Dapper": "[2.1.66, 2.1.66]"
         }
       },
@@ -1520,7 +1520,7 @@
         "type": "Project",
         "dependencies": {
           "AutoMapper": "[14.0.0, 14.0.0]",
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Microsoft.EntityFrameworkCore.Relational": "[8.0.8, 8.0.8]",
           "Microsoft.EntityFrameworkCore.SqlServer": "[8.0.8, 8.0.8]",
           "Microsoft.EntityFrameworkCore.Sqlite": "[8.0.8, 8.0.8]",
@@ -1533,7 +1533,7 @@
       "migrator": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Microsoft.Extensions.Logging": "[10.0.8, 10.0.8]",
           "dbup-sqlserver": "[7.2.0, 7.2.0]"
         }
@@ -1541,22 +1541,22 @@
       "mysqlmigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       },
       "postgresmigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       },
       "sqlitemigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       }
     }
