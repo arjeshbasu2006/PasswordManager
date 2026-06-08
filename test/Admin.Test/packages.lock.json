@@ -1433,11 +1433,11 @@
       },
       "Stripe.net": {
         "type": "Transitive",
-        "resolved": "48.5.0",
-        "contentHash": "wOAZYR0EnrLMok/ScfVOpTxjci+n3vFP0A7w/BE63yJdkRSDwZVCJIhlOjeJvgyQnMX8ZbwDAHMaxaiDa0Z5TA==",
+        "resolved": "51.2.0",
+        "contentHash": "lxylbSfZDXK9hW2ZvivnxLL/raCOxlvjUYyv2IXwWbq1DUxQ9OFhMwslLq+7JudBQ0ysd9ThV34CjrByyFnu7w==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "System.Configuration.ConfigurationManager": "8.0.0"
+          "System.Configuration.ConfigurationManager": "9.0.0"
         }
       },
       "Swashbuckle.AspNetCore.Swagger": {
@@ -1607,11 +1607,11 @@
       "admin": {
         "type": "Project",
         "dependencies": {
-          "Commercial.Core": "[2026.5.0, )",
-          "Commercial.Infrastructure.EntityFramework": "[2026.5.0, )",
-          "Core": "[2026.5.0, )",
-          "Migrator": "[2026.5.0, )",
-          "MySqlMigrations": "[2026.5.0, )",
+          "Commercial.Core": "[2026.6.0, )",
+          "Commercial.Infrastructure.EntityFramework": "[2026.6.0, )",
+          "Core": "[2026.6.0, )",
+          "Migrator": "[2026.6.0, )",
+          "MySqlMigrations": "[2026.6.0, )",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "[1.15.3, )",
           "OpenTelemetry.Extensions.Hosting": "[1.15.3, )",
           "OpenTelemetry.Instrumentation.AspNetCore": "[1.15.0, )",
@@ -1619,15 +1619,15 @@
           "OpenTelemetry.Instrumentation.Http": "[1.15.0, )",
           "OpenTelemetry.Instrumentation.Runtime": "[1.15.0, )",
           "OpenTelemetry.Instrumentation.SqlClient": "[1.12.0-beta.3, )",
-          "PostgresMigrations": "[2026.5.0, )",
-          "SharedWeb": "[2026.5.0, )",
-          "SqliteMigrations": "[2026.5.0, )"
+          "PostgresMigrations": "[2026.6.0, )",
+          "SharedWeb": "[2026.6.0, )",
+          "SqliteMigrations": "[2026.6.0, )"
         }
       },
       "commercial.core": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "CsvHelper": "[33.1.0, 33.1.0]"
         }
       },
@@ -1635,8 +1635,8 @@
         "type": "Project",
         "dependencies": {
           "AutoMapper": "[14.0.0, 14.0.0]",
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       },
       "common": {
@@ -1644,7 +1644,7 @@
         "dependencies": {
           "AutoFixture.AutoNSubstitute": "[4.18.1, )",
           "AutoFixture.Xunit2": "[4.18.1, )",
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Kralizek.AutoFixture.Extensions.MockHttp": "[2.2.1, 2.2.1]",
           "Microsoft.Extensions.TimeProvider.Testing": "[10.6.0, 10.6.0]",
           "Microsoft.NET.Test.Sdk": "[18.0.1, )",
@@ -1697,7 +1697,7 @@
           "RabbitMQ.Client": "[7.1.2, 7.1.2]",
           "SendGrid": "[9.29.3, 9.29.3]",
           "Serilog.Extensions.Logging.File": "[3.0.0, 3.0.0]",
-          "Stripe.net": "[48.5.0, 48.5.0]",
+          "Stripe.net": "[51.2.0, 51.2.0]",
           "YubicoDotNetClient": "[1.2.0, 1.2.0]",
           "ZiggyCreatures.FusionCache": "[2.0.2, 2.0.2]",
           "ZiggyCreatures.FusionCache.Backplane.StackExchangeRedis": "[2.0.2, 2.0.2]",
@@ -1707,7 +1707,7 @@
       "infrastructure.dapper": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Dapper": "[2.1.66, 2.1.66]"
         }
       },
@@ -1715,7 +1715,7 @@
         "type": "Project",
         "dependencies": {
           "AutoMapper": "[14.0.0, 14.0.0]",
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Microsoft.EntityFrameworkCore.Relational": "[8.0.8, 8.0.8]",
           "Microsoft.EntityFrameworkCore.SqlServer": "[8.0.8, 8.0.8]",
           "Microsoft.EntityFrameworkCore.Sqlite": "[8.0.8, 8.0.8]",
@@ -1728,7 +1728,7 @@
       "migrator": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
           "Microsoft.Extensions.Logging": "[10.0.8, 10.0.8]",
           "dbup-sqlserver": "[7.2.0, 7.2.0]"
         }
@@ -1736,23 +1736,23 @@
       "mysqlmigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       },
       "postgresmigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       },
       "sharedweb": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.Dapper": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )",
+          "Core": "[2026.6.0, )",
+          "Infrastructure.Dapper": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )",
           "Microsoft.Bot.Builder.Integration.AspNet.Core": "[4.23.0, 4.23.0]",
           "Swashbuckle.AspNetCore.SwaggerGen": "[10.1.7, 10.1.7]"
         }
@@ -1760,8 +1760,8 @@
       "sqlitemigrations": {
         "type": "Project",
         "dependencies": {
-          "Core": "[2026.5.0, )",
-          "Infrastructure.EntityFramework": "[2026.5.0, )"
+          "Core": "[2026.6.0, )",
+          "Infrastructure.EntityFramework": "[2026.6.0, )"
         }
       }
     }
